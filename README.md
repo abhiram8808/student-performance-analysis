@@ -64,6 +64,7 @@ student-performance-analysis/
 │   └── app.py
 ├── visualizations/
 ├── requirements.txt
+├── .gitignore
 └── README.md
 ```
 
@@ -72,7 +73,7 @@ student-performance-analysis/
 ### 1. Clone the repository
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
+git clone https://github.com/abhiram8808/student-performance-analysis.git
 cd student-performance-analysis
 ```
 
